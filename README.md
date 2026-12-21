@@ -1,7 +1,7 @@
 # APL745: Deep Learning for Mechanics (IIT Delhi)
 
 ## Practical 1: Backpropagation and Computation Graphs
-[Composite Laminate Failure-Mode Classification](./Practical_1_Laminate_Failure_Classification)
+[Composite Laminate Failure-Mode Classification](./Assignment_1_Backpropagation_and_Computation_Graphs)
 
 * Implemented a multi-layer perceptron in NumPy with a hand-derived backward pass and no automatic differentiation.
 * Classified the first-ply failure mode of eight-ply symmetric laminates into five classes, using 20,000 labelled and 8,000 test specimens.
@@ -11,7 +11,7 @@
 * Validated on a grouped split by material and process signature to prevent leakage, with early stopping on validation loss.
 
 ## Practical 2: Optimisation in Deep Learning
-[Optimising a Physics-Informed Neural Network Under a Gradient Budget](./Practical_2_Optimisation)
+[Optimising a Physics-Informed Neural Network Under a Gradient Budget](./Assignment_2_Optimisation_in_Deep_Learning)
 
 * Wrote the optimiser by hand, without `torch.optim` or `scipy.optimize`, to train a fixed 9,601-parameter PINN for the viscous Burgers equation in PyTorch.
 * Worked within a budget of 1,500 gradient queries across three objectives: PDE residual, initial condition and boundary condition.
@@ -21,7 +21,7 @@
 * Reproduced submitted predictions to within 1e-6 per point using fixed seeds and thread count.
 
 ## Practical 3: Convolutional Neural Networks and Dropout
-[Defect Screening in Weld Radiographs](./Practical_3_Weld_Defect_CNN)
+[Defect Screening in Weld Radiographs](./Assignment_3_Convolutional_Neural_Networks_and_Dropout)
 
 * Built a 47,813-parameter CNN in NumPy with hand-derived backward passes for convolution, pooling, dropout and dense layers.
 * Classified 48×48 weld radiographs into five classes (no defect, porosity, crack, inclusion, lack of fusion) from 3,500 labelled films.
@@ -31,7 +31,7 @@
 * Scored 0.745 public leaderboard accuracy against a 0.662 validation estimate, and analysed the gap.
 
 ## Practical 4: Sequence Modelling and Backpropagation Through Time
-[Displacement Reconstruction for a Base-Isolated Structure](./Practical_4_LSTM_BPTT)
+[Displacement Reconstruction for a Base-Isolated Structure](./Assingment_4_Sequence_Modelling_and_Backpropagation_Through_Time)
 
 * Implemented an LSTM with a linear skip connection (103,113 parameters) in NumPy, with hand-derived truncated BPTT.
 * Reconstructed structural displacement from ground acceleration alone, using 160 training and 64 test records.
@@ -41,7 +41,7 @@
 * Improved public leaderboard RMSE from 2.53 cm (baseline) to 1.29 cm, and analysed errors by shaking phase.
 
 ## Practical 5: Graph Neural Networks
-[Steady Temperature Field Prediction on Plates with Holes](./Practical_5_GNN)
+[Steady Temperature Field Prediction on Plates with Holes](./Assignment_5_Graph_Neural_Networks)
 
 * Built an 8-layer message-passing GNN (1,109,633 parameters) from scratch in PyTorch, without PyTorch Geometric or DGL.
 * Predicted node-level temperatures on unseen irregular meshes, using 800 training and 400 test plates.
